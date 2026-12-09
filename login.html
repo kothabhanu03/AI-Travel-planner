@@ -1,0 +1,4 @@
+{% extends "base.html" %}{% block title %}Login · AI Travel Planner{% endblock %}{% block content %}
+<div class="auth-wrap"><section class="auth-card"><div class="auth-icon">✈</div><p class="eyebrow">WELCOME BACK</p><h1>Log in to plan your trip</h1><p class="auth-sub">Access your travel itinerary, map, weather and budget planner.</p>
+<form method="post" class="auth-form"><label>Email address<input type="email" name="email" placeholder="you@example.com" required></label><label>Password<input type="password" name="password" placeholder="Enter your password" required></label><button class="primary full" type="submit">Login →</button></form>
+<p class="auth-switch">New here? <a href="/register">Create an account</a></p></section></div>{% endblock %}

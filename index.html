@@ -1,0 +1,9 @@
+{% extends "base.html" %}{% block title %}Plan a Trip{% endblock %}{% block content %}
+<section class="hero"><div><p class="eyebrow">TRAVEL SMARTER</p><h1>Your next trip,<br><span>planned in minutes.</span></h1><p class="sub">Create a day-wise travel itinerary, explore your destination on a map, check weather and manage your budget.</p></div><div class="plane">✈️</div></section>
+<section class="panel"><h2>Plan your trip</h2><form action="/plan" method="post" class="form-grid">
+<label>Destination<input name="destination" placeholder="e.g. Hyderabad, India" required></label>
+<label>Number of days<select name="days">{% for n in range(1,8) %}<option value="{{n}}" {% if n==2 %}selected{% endif %}>{{n}} day(s)</option>{% endfor %}</select></label>
+<label>Total budget (₹)<input type="number" name="budget" min="1" value="5000" required></label>
+<label>Interests<input name="interests" placeholder="Food, history, nature..." value="Sightseeing"></label>
+<button class="primary full" type="submit">Generate my travel plan →</button></form></section>
+<section class="feature-grid"><article><b>🗓️ Itinerary</b><p>Organized day-by-day activities.</p></article><article><b>🗺️ Interactive map</b><p>Find your destination location.</p></article><article><b>🌤️ Weather</b><p>Check a 7-day forecast.</p></article><article><b>💰 Budget</b><p>Compare estimated costs with your budget.</p></article></section>{% endblock %}

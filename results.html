@@ -1,0 +1,6 @@
+{% extends "base.html" %}{% block title %}Your Itinerary{% endblock %}{% block content %}
+<div class="page-head"><p class="eyebrow">YOUR TRIP</p><h1>{{trip.destination}}</h1><p>{{trip.days}} day(s) · Budget ₹{{"%.0f"|format(trip.budget)}} · Interests: {{trip.interests}}</p>
+{% if trip.ai_used %}<span class="tag">✨ Gemini AI itinerary</span>{% else %}<span class="tag">Sample itinerary · Add Gemini API key for AI generation</span>{% endif %}</div>
+<div class="actions"><a class="primary" href="/map">View map</a><a class="secondary" href="/weather">Weather</a><a class="secondary" href="/budget">Budget summary</a><a class="secondary" href="/download/pdf">Download PDF</a><a class="secondary" href="/download/markdown">Download Markdown</a></div>
+{% for day in trip.itinerary.days %}<section class="panel"><h2>Day {{day.day}} — {{day.title}}</h2>{% for a in day.activities %}<div class="activity"><span>{{a.time}}</span><div><b>{{a.place}}</b><p>{{a.description}}</p></div><strong>₹{{a.estimated_cost}}</strong></div>{% endfor %}</section>{% endfor %}
+<section class="panel"><h2>Travel tips</h2><ul>{% for t in trip.itinerary.get('tips',[]) %}<li>{{t}}</li>{% endfor %}</ul></section>{% endblock %}

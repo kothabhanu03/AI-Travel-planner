@@ -1,0 +1,1 @@
+{% extends "base.html" %}{% block title %}Trip Map{% endblock %}{% block content %}<div class="page-head"><p class="eyebrow">EXPLORE</p><h1>Destination map</h1><p>{{trip.place.name}}</p></div><section class="panel map-frame"><iframe src="{{ url_for('static', filename=trip.map_file) }}" title="Destination map"></iframe></section>{% endblock %}
