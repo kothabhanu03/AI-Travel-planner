@@ -1,0 +1,14 @@
+{
+  "kurvashirisha@2833": {
+    "username": "Bhanu prakash",
+    "password": "scrypt:32768:8:1$KhqLc3Abn7Ocmyq1$fad3da03a4487835db8c44b7fecd080563ffecb4a430ac4ef6f03cd50bc2c33437d8594beca8102d097f97f6a926d44cb82bb6726820455c61e3857daca2fba1"
+  },
+  "kothabhanu03@gmail.com": {
+    "username": "Bhanu prakash",
+    "password": "scrypt:32768:8:1$FqE6VbWo3oS6NmO9$76925ac9f9ad4a6c5cc49de1d2e6808561d79a6c2eeb310fa261e0b380c79c3bce7f9b795bcc46286c5804b81c415105bf264f3c9cb394603b5341a62806f7fd"
+  },
+  "kothabhanu02@gmail.com": {
+    "username": "Bhanu prakash",
+    "password": "scrypt:32768:8:1$dA7Q6aPDLUQkncxI$c3b2237c1eaad04451f1efbad3f4c15519d02a761a629e37761560d1531f92007326fe98d3f76b96c333bc4318d2bf3f5ec90fe04905c6bb443a4ac84452f649"
+  }
+}
